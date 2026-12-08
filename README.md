@@ -1,3 +1,5 @@
+[繁體中文](README.md) | [English](README.en.md)
+
 # Antigravity Tools Dashboard (用量儀表板)
 
 完全遵循 **Google Antigravity 2.0 原生 UI 外掛規範** 打造的本機用量與即時工作監控儀表板（免第三方 npm 套件、無需 CDP 注入、純本機讀取，支援 **Google Material 3 Expressive (M3E)** 與簡約雙主題）。
