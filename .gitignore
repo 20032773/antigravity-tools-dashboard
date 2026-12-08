@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.db
+*.db-wal
+*.db-shm
+*.json.gz
+settings.json
+usage-dashboard-backup-*.json

@@ -1,0 +1,12 @@
+{
+  "name": "usage-dashboard",
+  "displayName": "用量儀表板",
+  "version": "1.0.0",
+  "description": "本機全域 Token 與費用統計儀表板：追蹤每個工作的上下文容量、各專案與各模型 Token 明細、日/週/月/年與總累計用量及預估金額。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "開啟用量儀表板查看各專案與模型的 Token 統計",
+    "檢查目前對話的上下文視窗使用率與累計費用",
+    "統計本月與今年共消耗多少 Token 與預估金額"
+  ]
+}

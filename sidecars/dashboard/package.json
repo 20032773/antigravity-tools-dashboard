@@ -1,0 +1,6 @@
+{
+  "name": "usage-dashboard-sidecar",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Local Token and Cost Usage Dashboard sidecar for Antigravity"
+}
